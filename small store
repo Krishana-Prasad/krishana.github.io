@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="view port" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- For icons -->
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-shopping-cart"></i> Welcome to Our E-Commerce Store</h1>
+        <nav>
+            <a href="#products">Products</a> | <a href="email.html">Email Signup</a>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Shop the Best Deals</h1>
+            <p>Discover amazing products at unbeatable prices. Start your shopping journey today!</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+    
+    <section id="products" class="products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop" alt="Wireless Headphones">
+                <h3>Wireless Headphones</h3>
+                <p>$29.99</p>
+                <button class="add-to-cart" data-product="Wireless Headphones"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=200&fit=crop" alt="Smart Watch">
+                <h3>Smart Watch</h3>
+                <p>$49.99</p>
+                <button class="add-to-cart" data-product="Smart Watch"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=200&fit=crop" alt="Running Shoes">
+                <h3>Running Shoes</h3>
+                <p>$19.99</p>
+                <button class="add-to-cart" data-product="Running Shoes"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    
+    <section class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial">
+            <p>"Amazing quality and fast shipping!"</p>
+            <cite>- John Doe</cite>
+        </div>
+        <div class="testimonial">
+            <p>"Best deals I've ever found."</p>
+            <cite>- Jane Smith</cite>
+        </div>
+    </section>
+    
+    <section class="newsletter">
+        <h2>Stay Updated</h2>
+        <p>Subscribe for exclusive deals and new arrivals.</p>
+        <a href="email.html" class="btn">Sign Up Now</a>
+    </section>
+    
+    <footer>
+    body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+    color: #333; 
+    animation: fadeIn 1s ease-in; 
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+header { 
+    background: linear-gradient(90deg, #333, #555); 
+    color: white; 
+    padding: 1rem; 
+    text-align: center; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+header h1 { margin: 0; font-size: 2.5rem; }
+nav a { 
+    color: #ffcc00; 
+    margin: 0 1rem; 
+    text-decoration: none; 
+    transition: color 0.3s; 
+}
+nav a:hover { color: #fff; }
+
+.hero { 
+    background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 400px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); 
+    position: relative; 
+}
+.hero::before { 
+    content: ''; 
+    position: absolute; 
+    top: 0; left: 0; right: 0; bottom: 0; 
+    background: rgba(0,0,0,0.4); 
+}
+.hero-content { position: relative; z-index: 1; text-align: center; }
+.hero h1 { font-size: 3rem; margin: 0; }
+.btn { 
+    background: linear-gradient(45deg, #ff6600, #ff8533); 
+    color: white; 
+    padding: 0.75rem 1.5rem; 
+    text-decoration: none; 
+    border-radius: 25px; 
+    transition: transform 0.3s, box-shadow 0.3s; 
+    display: inline-block; 
+    margin-top: 1rem; 
+}
+.btn:hover { transform: scale(1.05); box-shadow: 0 4px 15px rgba(255,102,0,0.4); }
+
+.products { 
+    padding: 3rem 2rem; 
+    text-align: center; 
+    background: white; 
+}
+.products h2 { font-size: 2rem; margin-bottom: 2rem; }
+.product-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 2rem; 
+}
+.product { 
+    border: 1px solid #ddd; 
+    padding: 1.5rem; 
+    text-align: center; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    border-radius: 10px; 
+    transition: transform 0.3s, box-shadow 0.3s; 
+    background: #fff; 
+}
+.product:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2); 
+}
+.product img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 10px; 
+}
+.add-to-cart { 
+    background: linear-gradient(45deg, #28a745, #20c997); 
+    color: white; 
+    border: none; 
+    padding: 0.75rem 1rem; 
+    cursor: pointer; 
+    border-radius: 25px; 
+    transition: background 0.3s; 
+    margin-top: 1rem; 
+}
+.add-to-cart:hover { background: linear-gradient(45deg, #218838, #17a2b8); }
+
+.testimonials { 
+    padding: 3rem 2rem; 
+    background: #f8f9fa; 
+    text-align: center; 
+}
+.testimonials h2 { font-size: 2rem; }
+.testimonial { 
+    margin: 1rem; 
+    padding: 1rem; 
+    background: white; 
+    border-radius: 10px; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+
+.newsletter { 
+    padding: 3rem 2rem; 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+    color: white; 
+    text-align: center; 
+}
+
+footer { 
+    background: #333; 
+    color: white; 
+    text-align: center; 
+    padding: 1rem; 
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.2); 
+}
+document.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll('.add-to-cart');
+    buttons.forEach(button => {
+        button.addEventListener('click', (e) => {
+            const product = e.target.getAttribute('data-product');
+            // Add a fun animation
+            e.target.innerHTML = '<i class="fas fa-check"></i> Added!';
+            setTimeout(() => {
+                e.target.innerHTML = '<i class="fas fa-cart-plus"></i> Add to Cart';
+            }, 2000);
+            alert(`${product} added to cart!`);
+            // In a real app, send to backend for cart management
+        });
+    });
+});
+    
+        <p>&copy; 2023 E-Commerce Platform. All rights reserved. <i class="fas fa-heart"></i></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
